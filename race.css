@@ -1,0 +1,58 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+i{
+    position:absolute;
+}
+div{
+    position:relative;
+    height:100px;
+    background-color: khaki;
+    margin-top: 20px;
+}
+.fa-car{
+    animation-name: race;
+    animation-duration: 5s;
+    animation-iteration-count: 3;
+    animation-delay: 2s;
+    animation-direction: reverse;
+    animation-timing-function: ease-in;
+}
+.fa-car-side{
+    animation-name: race;
+    animation-duration: 5s;
+    animation-iteration-count: 2;
+    animation-delay: 2s;
+    animation-direction: alternate;
+    animation-timing-function: ease-out;
+
+}
+.fa-car-on{
+    animation-name: race;
+    animation-duration: 5s;
+    animation-iteration-count: 1;
+    animation-delay: 2s;
+    
+    animation-timing-function: ease-in-out;
+
+}
+.fa-car-burst{
+    animation-name: race;
+    animation-duration: 5s;
+    animation-iteration-count: 1;
+    animation-delay: 2s;
+    
+    animation-timing-function: linear;
+
+}
+
+@keyframes race{
+    from{
+        left:0%;
+    }
+    to{
+        left:98%;
+    }
+}
